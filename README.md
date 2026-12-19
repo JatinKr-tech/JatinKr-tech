@@ -8,8 +8,8 @@
 
 | Project                                                                          | Stack             | Notes                                                                    |
 | :------------------------------------------------------------------------------- | :---------------- | :----------------------------------------------------------------------- |
-| **AutoPilot Bot** _(v2)_                                                         | TS · Node · C++20 | Multi-agent Windows orchestrator (_architected by me, AI-assisted code_) |
-| **[Learn-C](https://github.com/JatinKr-tech/Learn-C)**                           | C                 | Notes & drills from _Beej's Guide_ _(pointers & memory)_                 |
+| **[AutoPilot-Bot](https://github.com/JatinKr-tech/Autopilot-Bot)** _(v2)_                                                         | TS · Node · C++20 | Multi-agent Windows orchestrator (_architected by me, AI-assisted code_) |
+| **[Learn-C](https://github.com/JatinKr-tech/Learn-C)**                           | C                 | Notes & drills from _Beej's Guide                |
 | **[javascript-deep-dive](https://github.com/JatinKr-tech/javascript-deep-dive)** | JS                | 100+ commits · _javascript.info_ Part 1                                  |
 | **[Learning-Nodejs](https://github.com/JatinKr-tech/Learning-Nodejs)**           | Node.js           | 41 commits · official Node docs                                          |
 | **[College.github.io](https://github.com/JatinKr-tech/College.github.io)**       | HTML · CSS        | Live GitHub Pages site                                                   |
