@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 42" width="148" height="42" shape-rendering="crispEdges" role="img" aria-label="Instagram">
+  <defs>
+    <linearGradient id="btn_instagram_bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2d2642"/>
+      <stop offset="100%" stop-color="#1a172b"/>
+    </linearGradient>
+    <clipPath id="btn_instagram_clip">
+      <rect x="5" y="6" width="138" height="31"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Minecraft dark pixel frame -->
+  <rect x="3" y="4" width="142" height="35" fill="#050b14"/>
+  <!-- Button stone/ice face -->
+  <rect x="5" y="6" width="138" height="31" fill="url(#btn_instagram_bg)"/>
+
+  <!-- Classic raised Minecraft GUI bevel -->
+  <rect x="5" y="6" width="138" height="2" fill="#6b5485"/>
+  <rect x="5" y="6" width="2" height="31" fill="#6b5485" opacity="0.85"/>
+  <rect x="5" y="35" width="138" height="2" fill="#070e19"/>
+  <rect x="141" y="6" width="2" height="31" fill="#0a1526"/>
+
+  <!-- Subtle snow dusting on top edge -->
+  <rect x="5" y="5" width="22" height="2" fill="#f0f7ff" opacity="0.9"/>
+  <rect x="5" y="7" width="6" height="2" fill="#f0f7ff" opacity="0.6"/>
+  <rect x="119" y="5" width="24" height="2" fill="#f0f7ff" opacity="0.9"/>
+  <rect x="135" y="7" width="8" height="2" fill="#f0f7ff" opacity="0.6"/>
+
+  <!-- Subtle enchanted-glint sweep -->
+  <g clip-path="url(#btn_instagram_clip)" opacity="0.10">
+    <polygon points="-30,0 -8,0 -22,42 -44,42" fill="#ffffff">
+      <animateTransform attributeName="transform" type="translate" values="0,0;210,0;210,0" dur="5.0s" begin="-1.8s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <!-- Crisp 8x8 pixel icon -->
+  <rect x="27" y="13" width="2" height="2" fill="#f9a8d4"/><rect x="29" y="13" width="2" height="2" fill="#f9a8d4"/><rect x="31" y="13" width="2" height="2" fill="#f9a8d4"/><rect x="33" y="13" width="2" height="2" fill="#f9a8d4"/><rect x="35" y="13" width="2" height="2" fill="#f9a8d4"/><rect x="37" y="13" width="2" height="2" fill="#f9a8d4"/><rect x="25" y="15" width="2" height="2" fill="#f9a8d4"/><rect x="39" y="15" width="2" height="2" fill="#f9a8d4"/><rect x="25" y="17" width="2" height="2" fill="#f9a8d4"/><rect x="31" y="17" width="2" height="2" fill="#f9a8d4"/><rect x="33" y="17" width="2" height="2" fill="#f9a8d4"/><rect x="39" y="17" width="2" height="2" fill="#f9a8d4"/><rect x="25" y="19" width="2" height="2" fill="#f9a8d4"/><rect x="29" y="19" width="2" height="2" fill="#f9a8d4"/><rect x="35" y="19" width="2" height="2" fill="#f9a8d4"/><rect x="39" y="19" width="2" height="2" fill="#f9a8d4"/><rect x="25" y="21" width="2" height="2" fill="#f9a8d4"/><rect x="29" y="21" width="2" height="2" fill="#f9a8d4"/><rect x="35" y="21" width="2" height="2" fill="#f9a8d4"/><rect x="39" y="21" width="2" height="2" fill="#f9a8d4"/><rect x="25" y="23" width="2" height="2" fill="#f9a8d4"/><rect x="31" y="23" width="2" height="2" fill="#f9a8d4"/><rect x="33" y="23" width="2" height="2" fill="#f9a8d4"/><rect x="39" y="23" width="2" height="2" fill="#f9a8d4"/><rect x="25" y="25" width="2" height="2" fill="#f9a8d4"/><rect x="39" y="25" width="2" height="2" fill="#f9a8d4"/><rect x="27" y="27" width="2" height="2" fill="#f9a8d4"/><rect x="29" y="27" width="2" height="2" fill="#f9a8d4"/><rect x="31" y="27" width="2" height="2" fill="#f9a8d4"/><rect x="33" y="27" width="2" height="2" fill="#f9a8d4"/><rect x="35" y="27" width="2" height="2" fill="#f9a8d4"/><rect x="37" y="27" width="2" height="2" fill="#f9a8d4"/>
+  <rect x="37" y="14" width="2" height="2" fill="#f9a8d4"/>
+
+  <!-- Minecraft-style drop-shadow label -->
+  <g shape-rendering="auto">
+    <text x="50" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#050b14">Instagram</text>
+    <text x="49" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#f0f9ff">Instagram</text>
+  </g>
+</svg>

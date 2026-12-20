@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 42" width="148" height="42" shape-rendering="crispEdges" role="img" aria-label="GitHub">
+  <defs>
+    <linearGradient id="btn_github_bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f344d"/>
+      <stop offset="100%" stop-color="#122133"/>
+    </linearGradient>
+    <clipPath id="btn_github_clip">
+      <rect x="5" y="6" width="138" height="31"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Minecraft dark pixel frame -->
+  <rect x="3" y="4" width="142" height="35" fill="#050b14"/>
+  <!-- Button stone/ice face -->
+  <rect x="5" y="6" width="138" height="31" fill="url(#btn_github_bg)"/>
+
+  <!-- Classic raised Minecraft GUI bevel -->
+  <rect x="5" y="6" width="138" height="2" fill="#4d7196"/>
+  <rect x="5" y="6" width="2" height="31" fill="#4d7196" opacity="0.85"/>
+  <rect x="5" y="35" width="138" height="2" fill="#070e19"/>
+  <rect x="141" y="6" width="2" height="31" fill="#0a1526"/>
+
+  <!-- Subtle snow dusting on top edge -->
+  <rect x="5" y="5" width="22" height="2" fill="#e8f3ff" opacity="0.9"/>
+  <rect x="5" y="7" width="6" height="2" fill="#e8f3ff" opacity="0.6"/>
+  <rect x="119" y="5" width="24" height="2" fill="#e8f3ff" opacity="0.9"/>
+  <rect x="135" y="7" width="8" height="2" fill="#e8f3ff" opacity="0.6"/>
+
+  <!-- Subtle enchanted-glint sweep -->
+  <g clip-path="url(#btn_github_clip)" opacity="0.10">
+    <polygon points="-30,0 -8,0 -22,42 -44,42" fill="#ffffff">
+      <animateTransform attributeName="transform" type="translate" values="0,0;210,0;210,0" dur="4.0s" begin="-0.0s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <!-- Crisp 8x8 pixel icon -->
+  <rect x="41" y="13" width="2" height="2" fill="#e0f2fe"/><rect x="43" y="13" width="2" height="2" fill="#e0f2fe"/><rect x="45" y="13" width="2" height="2" fill="#e0f2fe"/><rect x="47" y="13" width="2" height="2" fill="#e0f2fe"/><rect x="39" y="15" width="2" height="2" fill="#e0f2fe"/><rect x="41" y="15" width="2" height="2" fill="#e0f2fe"/><rect x="43" y="15" width="2" height="2" fill="#e0f2fe"/><rect x="45" y="15" width="2" height="2" fill="#e0f2fe"/><rect x="47" y="15" width="2" height="2" fill="#e0f2fe"/><rect x="49" y="15" width="2" height="2" fill="#e0f2fe"/><rect x="37" y="17" width="2" height="2" fill="#e0f2fe"/><rect x="39" y="17" width="2" height="2" fill="#e0f2fe"/><rect x="41" y="17" width="2" height="2" fill="#0b1628"/><rect x="43" y="17" width="2" height="2" fill="#e0f2fe"/><rect x="45" y="17" width="2" height="2" fill="#e0f2fe"/><rect x="47" y="17" width="2" height="2" fill="#0b1628"/><rect x="49" y="17" width="2" height="2" fill="#e0f2fe"/><rect x="51" y="17" width="2" height="2" fill="#e0f2fe"/><rect x="37" y="19" width="2" height="2" fill="#e0f2fe"/><rect x="39" y="19" width="2" height="2" fill="#e0f2fe"/><rect x="41" y="19" width="2" height="2" fill="#e0f2fe"/><rect x="43" y="19" width="2" height="2" fill="#e0f2fe"/><rect x="45" y="19" width="2" height="2" fill="#e0f2fe"/><rect x="47" y="19" width="2" height="2" fill="#e0f2fe"/><rect x="49" y="19" width="2" height="2" fill="#e0f2fe"/><rect x="51" y="19" width="2" height="2" fill="#e0f2fe"/><rect x="39" y="21" width="2" height="2" fill="#e0f2fe"/><rect x="41" y="21" width="2" height="2" fill="#e0f2fe"/><rect x="43" y="21" width="2" height="2" fill="#e0f2fe"/><rect x="45" y="21" width="2" height="2" fill="#e0f2fe"/><rect x="47" y="21" width="2" height="2" fill="#e0f2fe"/><rect x="49" y="21" width="2" height="2" fill="#e0f2fe"/><rect x="41" y="23" width="2" height="2" fill="#e0f2fe"/><rect x="43" y="23" width="2" height="2" fill="#e0f2fe"/><rect x="45" y="23" width="2" height="2" fill="#e0f2fe"/><rect x="47" y="23" width="2" height="2" fill="#e0f2fe"/><rect x="39" y="25" width="2" height="2" fill="#e0f2fe"/><rect x="43" y="25" width="2" height="2" fill="#e0f2fe"/><rect x="45" y="25" width="2" height="2" fill="#e0f2fe"/><rect x="49" y="25" width="2" height="2" fill="#e0f2fe"/><rect x="37" y="27" width="2" height="2" fill="#e0f2fe"/><rect x="51" y="27" width="2" height="2" fill="#e0f2fe"/>
+  
+
+  <!-- Minecraft-style drop-shadow label -->
+  <g shape-rendering="auto">
+    <text x="62" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#050b14">GitHub</text>
+    <text x="61" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#f0f9ff">GitHub</text>
+  </g>
+</svg>

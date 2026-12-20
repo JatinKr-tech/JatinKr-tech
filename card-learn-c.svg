@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 124" width="380" height="124" shape-rendering="crispEdges" role="img" aria-label="Learn-C">
+  <defs>
+    <linearGradient id="card_learn_c_bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#142338"/>
+      <stop offset="100%" stop-color="#0b1628"/>
+    </linearGradient>
+    <clipPath id="card_learn_c_clip">
+      <rect x="8" y="8" width="364" height="108"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Minecraft dark pixel frame -->
+  <rect x="6" y="6" width="368" height="112" fill="#050b14"/>
+  <!-- Inner frosted deepslate background -->
+  <rect x="8" y="8" width="364" height="108" fill="url(#card_learn_c_bg)"/>
+
+  <!-- Minecraft GUI bevel (light top/left, shadow bottom/right) -->
+  <rect x="8" y="8" width="364" height="2" fill="#3a5a7c"/>
+  <rect x="8" y="8" width="2" height="108" fill="#2b4563"/>
+  <rect x="8" y="114" width="364" height="2" fill="#070f1c"/>
+  <rect x="370" y="8" width="2" height="108" fill="#0d1b2e"/>
+
+  <!-- Snow cap layer along top of block card -->
+  <rect x="8" y="8" width="364" height="4" fill="#e8f3ff"/><rect x="8" y="8" width="364" height="2" fill="#ffffff"/><rect x="50" y="12" width="12" height="5" fill="#cfe6fb"/><rect x="50" y="12" width="12" height="2" fill="#e8f3ff"/><rect x="106" y="12" width="12" height="3" fill="#cfe6fb"/><rect x="106" y="12" width="12" height="2" fill="#e8f3ff"/><rect x="162" y="12" width="8" height="5" fill="#cfe6fb"/><rect x="162" y="12" width="8" height="2" fill="#e8f3ff"/><rect x="218" y="12" width="12" height="3" fill="#cfe6fb"/><rect x="218" y="12" width="12" height="2" fill="#e8f3ff"/><rect x="274" y="12" width="12" height="5" fill="#cfe6fb"/><rect x="274" y="12" width="12" height="2" fill="#e8f3ff"/><rect x="330" y="12" width="8" height="3" fill="#cfe6fb"/><rect x="330" y="12" width="8" height="2" fill="#e8f3ff"/>
+
+  <!-- Subtle enchanted-glint sweep (very gentle) -->
+  <g clip-path="url(#card_learn_c_clip)" opacity="0.06">
+    <polygon points="-40,0 10,0 -20,124 -70,124" fill="#7dd3fc">
+      <animateTransform attributeName="transform" type="translate" values="0,0;480,0;480,0" dur="3.8s" begin="-0.8s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <!-- Pixel icon slot (authentic Minecraft item square, NO button styling) -->
+  <rect x="22" y="23" width="30" height="30" fill="#091322"/>
+  <rect x="22" y="23" width="30" height="2" fill="#050b14"/>
+  <rect x="22" y="23" width="2" height="30" fill="#050b14"/>
+  <rect x="22" y="51" width="30" height="2" fill="#2b4563"/>
+  <rect x="50" y="23" width="2" height="30" fill="#2b4563"/>
+  <rect x="34" y="26" width="3" height="3" fill="#e0f2fe"/><rect x="37" y="26" width="3" height="3" fill="#e0f2fe"/><rect x="31" y="29" width="3" height="3" fill="#e0f2fe"/><rect x="34" y="29" width="3" height="3" fill="#7dd3fc"/><rect x="37" y="29" width="3" height="3" fill="#7dd3fc"/><rect x="40" y="29" width="3" height="3" fill="#e0f2fe"/><rect x="28" y="32" width="3" height="3" fill="#e0f2fe"/><rect x="31" y="32" width="3" height="3" fill="#7dd3fc"/><rect x="34" y="32" width="3" height="3" fill="#0ea5e9"/><rect x="37" y="32" width="3" height="3" fill="#0ea5e9"/><rect x="40" y="32" width="3" height="3" fill="#7dd3fc"/><rect x="43" y="32" width="3" height="3" fill="#e0f2fe"/><rect x="25" y="35" width="3" height="3" fill="#e0f2fe"/><rect x="28" y="35" width="3" height="3" fill="#7dd3fc"/><rect x="31" y="35" width="3" height="3" fill="#0ea5e9"/><rect x="34" y="35" width="3" height="3" fill="#0ea5e9"/><rect x="37" y="35" width="3" height="3" fill="#0ea5e9"/><rect x="40" y="35" width="3" height="3" fill="#0ea5e9"/><rect x="43" y="35" width="3" height="3" fill="#7dd3fc"/><rect x="46" y="35" width="3" height="3" fill="#e0f2fe"/><rect x="25" y="38" width="3" height="3" fill="#e0f2fe"/><rect x="28" y="38" width="3" height="3" fill="#7dd3fc"/><rect x="31" y="38" width="3" height="3" fill="#0ea5e9"/><rect x="34" y="38" width="3" height="3" fill="#0369a1"/><rect x="37" y="38" width="3" height="3" fill="#0ea5e9"/><rect x="40" y="38" width="3" height="3" fill="#0ea5e9"/><rect x="43" y="38" width="3" height="3" fill="#7dd3fc"/><rect x="46" y="38" width="3" height="3" fill="#e0f2fe"/><rect x="28" y="41" width="3" height="3" fill="#e0f2fe"/><rect x="31" y="41" width="3" height="3" fill="#7dd3fc"/><rect x="34" y="41" width="3" height="3" fill="#0ea5e9"/><rect x="37" y="41" width="3" height="3" fill="#0ea5e9"/><rect x="40" y="41" width="3" height="3" fill="#7dd3fc"/><rect x="43" y="41" width="3" height="3" fill="#e0f2fe"/><rect x="31" y="44" width="3" height="3" fill="#e0f2fe"/><rect x="34" y="44" width="3" height="3" fill="#7dd3fc"/><rect x="37" y="44" width="3" height="3" fill="#7dd3fc"/><rect x="40" y="44" width="3" height="3" fill="#e0f2fe"/><rect x="34" y="47" width="3" height="3" fill="#e0f2fe"/><rect x="37" y="47" width="3" height="3" fill="#e0f2fe"/>
+
+  <!-- Tiny twinkling frost pixel in corner -->
+  <rect x="356" y="94" width="3" height="3" fill="#7dd3fc" opacity="0.25">
+    <animate attributeName="opacity" values="0.18;0.85;0.18" dur="3.8s" begin="-0.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Crisp typography (smooth anti-aliased text, NO button boxes/pills) -->
+  <g shape-rendering="auto">
+    <text x="60" y="41" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#f0f9ff">Learn-C</text>
+    
+    <text x="358" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7dd3fc" opacity="0.7">↗</text>
+
+    <text x="22" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">Notes &amp; drills from Beej&#x27;s Guide</text>
+    <text x="22" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#7c93ad">Currently on pointers &amp; memory</text>
+
+    <text x="22" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#7dd3fc">C</text>
+  </g>
+</svg>
